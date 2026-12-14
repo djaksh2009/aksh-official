@@ -1,0 +1,43 @@
+{
+  "presave": "",
+  "tracks": [
+    {
+      "date": "2026-12-16T00:00:00+05:30",
+      "title": ""
+    },
+    {
+      "date": "2026-12-19T00:00:00+05:30",
+      "title": ""
+    },
+    {
+      "date": "2026-12-22T00:00:00+05:30",
+      "title": ""
+    },
+    {
+      "date": "2026-12-25T00:00:00+05:30",
+      "title": ""
+    },
+    {
+      "date": "2026-12-28T00:00:00+05:30",
+      "title": ""
+    },
+    {
+      "date": "2026-12-31T00:00:00+05:30",
+      "title": ""
+    }
+  ],
+  "shows": [
+    {
+      "date": "2026-12-11",
+      "name": "Squad Grand Launch",
+      "venue": "Squad Sports Bar, Bengaluru",
+      "detail": "Opening set ahead of DJ Cronic"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Live DJ Set",
+      "venue": "Squad Sports Bar, Bengaluru",
+      "detail": "Live performance"
+    }
+  ]
+}

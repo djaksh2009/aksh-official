@@ -1,6 +1,3 @@
-# AKSH official website
-Upload all files and the assets folder to the root of your GitHub repository. In Settings → Pages, select Deploy from a branch, main, / (root).
-
-Edit shows.json to add shows (date YYYY-MM-DD, name, venue, city, details, tickets). Shows move to past after their date in India. Edit releases.json with entries containing title, date, url. Add actual photographs and videos to assets and link them in media.html.
-
-Verify the booking email in contact.html before publishing; it is provisional. EPK is a web page with print-to-PDF and logo download, not a completed press-kit PDF. No secure admin or backend is included. Spotify embed requires internet. Preview locally with python3 -m http.server 8000 from this folder.
+# AKSH V2
+Upload all files and assets to the existing repository root, replacing V1 files. GitHub Pages uses main / root. Remove any old public EPK PDF if present; if it was committed previously it may remain in Git history. This package does not contain it or unrevealed track names.
+Edit content.json to publish track titles on reveal days, add shows (YYYY-MM-DD), or add an HTTPS pre-save URL. Dates are suggested, not automatic publication. Never commit future secret titles. The booking form opens an email draft. Secure admin dashboard requires separate backend setup and is not included in this public build. SoundCloud and YouTube links are omitted pending verification. 
